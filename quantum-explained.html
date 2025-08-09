@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Quantum Computing Works - Qarakal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="quantum-explained.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="pics/logo Qarakal.png" alt="Qarakal Logo" class="logo-img">
+                <span class="logo-text">Qarakal</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="timeline.html" class="nav-link">Timeline</a>
+                </li>
+                <li class="nav-item">
+                    <a href="technology.html" class="nav-link">Technology</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="quantum-explained.html" class="nav-link active">How It Works</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="quantum-hero">
+        <div class="container">
+            <div class="quantum-hero-content">
+                <h1>How Quantum Computing Works</h1>
+                <p>Understanding the revolutionary technology that's changing the world</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">2^n</span>
+                        <span class="stat-label">States Simultaneously</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">∞</span>
+                        <span class="stat-label">Possibilities</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">0°K</span>
+                        <span class="stat-label">Operating Temperature</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="quantum-visualization">
+            <div class="qubit-animation"></div>
+        </div>
+    </section>
+
+    <!-- Quantum Computer Components -->
+    <section class="quantum-computer-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Quantum Computer Components</h2>
+                <p>Understanding the key parts of a quantum computer</p>
+            </div>
+            
+            <!-- Main Quantum Computer Image -->
+            <div class="quantum-computer-main">
+                <img src="pics/heroq.png" alt="Qarakal Quantum Computer" class="quantum-main-img">
+                <div class="quantum-overlay">
+                    <div class="overlay-point" style="top: 20%; left: 30%;" data-component="qubits">
+                        <div class="point-marker"></div>
+                        <div class="point-label">Qubits - Quantum bits that can exist in multiple states simultaneously, enabling exponential computational power</div>
+                    </div>
+                    <div class="overlay-point" style="top: 60%; left: 70%;" data-component="cryostat">
+                        <div class="point-marker"></div>
+                        <div class="point-label">Cryostat - Maintains temperatures near absolute zero (-273°C) to preserve quantum coherence</div>
+                    </div>
+                    <div class="overlay-point" style="top: 40%; left: 80%;" data-component="control">
+                        <div class="point-marker"></div>
+                        <div class="point-label">Control System - Manages quantum operations, gates, and measurements</div>
+                    </div>
+                    <div class="overlay-point" style="top: 80%; left: 50%;" data-component="readout">
+                        <div class="point-marker"></div>
+                        <div class="point-label">Readout System - Measures quantum states and converts to classical information</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="components-grid">
+                <div class="component-card" data-component="qubits">
+                    <div class="component-image">
+                        <img src="pics/carakal.png" alt="Qubits" class="component-img">
+                    </div>
+                    <div class="component-icon">
+                        <i class="fas fa-atom"></i>
+                    </div>
+                    <h3>Qubits - The Quantum Bits</h3>
+                    <p>Quantum bits that can exist in multiple states simultaneously, unlike classical bits that are only 0 or 1. This superposition allows quantum computers to process exponentially more information.</p>
+                    <div class="component-features">
+                        <span class="feature">Superposition</span>
+                        <span class="feature">Entanglement</span>
+                        <span class="feature">Coherence</span>
+                    </div>
+                </div>
+                
+                <div class="component-card" data-component="cryostat">
+                    <div class="component-image">
+                        <img src="pics/computer.jpeg" alt="Cryostat" class="component-img">
+                    </div>
+                    <div class="component-icon">
+                        <i class="fas fa-snowflake"></i>
+                    </div>
+                    <h3>Cryostat - The Cooling System</h3>
+                    <p>Maintains temperatures near absolute zero (-273.15°C) to preserve quantum coherence. At these temperatures, quantum states can be maintained long enough for computation.</p>
+                    <div class="component-features">
+                        <span class="feature">0.01K Temperature</span>
+                        <span class="feature">Liquid Helium</span>
+                        <span class="feature">Coherence</span>
+                    </div>
+                </div>
+                
+                <div class="component-card" data-component="control">
+                    <div class="component-image">
+                        <img src="pics/heroq.png" alt="Control System" class="component-img">
+                    </div>
+                    <div class="component-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Control System</h3>
+                    <p>Manages quantum operations and measurements. It orchestrates all quantum operations, from initializing qubits to performing quantum gates and measurements.</p>
+                    <div class="component-features">
+                        <span class="feature">Initialization</span>
+                        <span class="feature">Quantum Gates</span>
+                        <span class="feature">Measurement</span>
+                    </div>
+                </div>
+                
+                <div class="component-card" data-component="readout">
+                    <div class="component-image">
+                        <img src="pics/carakal.png" alt="Readout System" class="component-img">
+                    </div>
+                    <div class="component-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Readout System</h3>
+                    <p>Measures quantum states and converts quantum information back to classical information that we can understand. It's the bridge between quantum and classical worlds.</p>
+                    <div class="component-features">
+                        <span class="feature">Measurement</span>
+                        <span class="feature">Conversion</span>
+                        <span class="feature">Output</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+                
+                <div class="component-details">
+                    <div class="detail-panel" id="qubits-panel">
+                        <h3>Qubits - The Heart of Quantum Computing</h3>
+                        <div class="detail-content">
+                            <div class="detail-text">
+                                <p>Unlike classical bits that can only be 0 or 1, qubits can exist in a superposition of both states simultaneously. This allows quantum computers to process exponentially more information.</p>
+                                <ul>
+                                    <li><strong>Superposition:</strong> Can be 0, 1, or both at the same time</li>
+                                    <li><strong>Entanglement:</strong> Multiple qubits can be correlated</li>
+                                    <li><strong>Coherence:</strong> Maintains quantum state for computation</li>
+                                </ul>
+                            </div>
+                            <div class="detail-visual">
+                                <div class="qubit-states">
+                                    <div class="state state-0">|0⟩</div>
+                                    <div class="state state-1">|1⟩</div>
+                                    <div class="state superposition">|ψ⟩ = α|0⟩ + β|1⟩</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="detail-panel" id="cryostat-panel">
+                        <h3>Cryostat - The Deep Freeze</h3>
+                        <div class="detail-content">
+                            <div class="detail-text">
+                                <p>The cryostat maintains temperatures near absolute zero (-273.15°C) to preserve quantum coherence. At these temperatures, quantum states can be maintained long enough for computation.</p>
+                                <ul>
+                                    <li><strong>Temperature:</strong> Near 0 Kelvin (-273.15°C)</li>
+                                    <li><strong>Purpose:</strong> Preserve quantum coherence</li>
+                                    <li><strong>Technology:</strong> Liquid helium cooling</li>
+                                </ul>
+                            </div>
+                            <div class="detail-visual">
+                                <div class="temperature-gauge">
+                                    <div class="gauge-fill"></div>
+                                    <span class="temp-value">0.01K</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="detail-panel" id="control-system-panel">
+                        <h3>Control System - The Quantum Orchestra</h3>
+                        <div class="detail-content">
+                            <div class="detail-text">
+                                <p>The control system orchestrates all quantum operations, from initializing qubits to performing quantum gates and measurements. It's the conductor of the quantum symphony.</p>
+                                <ul>
+                                    <li><strong>Initialization:</strong> Prepares qubits in known states</li>
+                                    <li><strong>Gates:</strong> Performs quantum operations</li>
+                                    <li><strong>Measurement:</strong> Reads quantum states</li>
+                                </ul>
+                            </div>
+                            <div class="detail-visual">
+                                <div class="control-flow">
+                                    <div class="flow-step">Initialize</div>
+                                    <div class="flow-arrow">→</div>
+                                    <div class="flow-step">Compute</div>
+                                    <div class="flow-arrow">→</div>
+                                    <div class="flow-step">Measure</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="detail-panel" id="readout-panel">
+                        <h3>Readout System - Quantum to Classical</h3>
+                        <div class="detail-content">
+                            <div class="detail-text">
+                                <p>The readout system converts quantum information back to classical information that we can understand. It's the bridge between the quantum and classical worlds.</p>
+                                <ul>
+                                    <li><strong>Measurement:</strong> Collapses quantum superposition</li>
+                                    <li><strong>Conversion:</strong> Quantum → Classical information</li>
+                                    <li><strong>Output:</strong> Binary results (0s and 1s)</li>
+                                </ul>
+                            </div>
+                            <div class="detail-visual">
+                                <div class="readout-process">
+                                    <div class="quantum-state">|ψ⟩</div>
+                                    <div class="process-arrow">→</div>
+                                    <div class="classical-result">0 or 1</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quantum Principles -->
+    <section class="quantum-principles">
+        <div class="container">
+            <div class="section-header">
+                <h2>Core Quantum Principles</h2>
+                <p>The fundamental concepts that make quantum computing possible</p>
+            </div>
+            <div class="principles-grid">
+                <div class="principle-card" data-principle="superposition">
+                    <div class="principle-icon">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3>Superposition</h3>
+                    <p>A quantum system can exist in multiple states simultaneously until measured</p>
+                    <div class="principle-animation">
+                        <div class="superposition-demo">
+                            <div class="qubit-demo"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="principle-card" data-principle="entanglement">
+                    <div class="principle-icon">
+                        <i class="fas fa-link"></i>
+                    </div>
+                    <h3>Entanglement</h3>
+                    <p>Multiple qubits can be correlated in ways impossible for classical systems</p>
+                    <div class="principle-animation">
+                        <div class="entanglement-demo">
+                            <div class="qubit-pair">
+                                <div class="qubit q1"></div>
+                                <div class="qubit q2"></div>
+                                <div class="entanglement-line"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="principle-card" data-principle="interference">
+                    <div class="principle-icon">
+                        <i class="fas fa-wave-square"></i>
+                    </div>
+                    <h3>Quantum Interference</h3>
+                    <p>Quantum states can interfere constructively or destructively</p>
+                    <div class="principle-animation">
+                        <div class="interference-demo">
+                            <div class="wave wave1"></div>
+                            <div class="wave wave2"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="principle-card" data-principle="measurement">
+                    <div class="principle-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Measurement Collapse</h3>
+                    <p>Measuring a quantum system collapses its superposition to a definite state</p>
+                    <div class="principle-animation">
+                        <div class="measurement-demo">
+                            <div class="measurement-qubit"></div>
+                            <div class="measurement-result"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quantum vs Classical -->
+    <section class="comparison-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Quantum vs Classical Computing</h2>
+                <p>Understanding the fundamental differences</p>
+            </div>
+            <div class="comparison-table">
+                <div class="comparison-header">
+                    <div class="comparison-cell"></div>
+                    <div class="comparison-cell">Classical Computing</div>
+                    <div class="comparison-cell">Quantum Computing</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-cell">Basic Unit</div>
+                    <div class="comparison-cell">Bit (0 or 1)</div>
+                    <div class="comparison-cell">Qubit (0, 1, or superposition)</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-cell">Processing</div>
+                    <div class="comparison-cell">Sequential</div>
+                    <div class="comparison-cell">Parallel</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-cell">States</div>
+                    <div class="comparison-cell">2^n states (n bits)</div>
+                    <div class="comparison-cell">2^n states simultaneously</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-cell">Temperature</div>
+                    <div class="comparison-cell">Room temperature</div>
+                    <div class="comparison-cell">Near absolute zero</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-cell">Error Correction</div>
+                    <div class="comparison-cell">Simple</div>
+                    <div class="comparison-cell">Complex</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Real-World Applications -->
+    <section class="applications-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Real-World Applications</h2>
+                <p>How quantum computing is transforming industries</p>
+            </div>
+            <div class="applications-grid">
+                <div class="application-card">
+                    <div class="application-icon">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <h3>Drug Discovery</h3>
+                    <p>Simulating molecular interactions to discover new drugs and treatments faster than ever before.</p>
+                    <div class="application-stats">
+                        <span class="stat">1000x Faster</span>
+                        <span class="stat">Molecular Simulation</span>
+                    </div>
+                </div>
+                
+                <div class="application-card">
+                    <div class="application-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Financial Modeling</h3>
+                    <p>Optimizing investment portfolios and risk assessment with unprecedented accuracy.</p>
+                    <div class="application-stats">
+                        <span class="stat">Real-time</span>
+                        <span class="stat">Risk Analysis</span>
+                    </div>
+                </div>
+                
+                <div class="application-card">
+                    <div class="application-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Cryptography</h3>
+                    <p>Breaking current encryption while creating unbreakable quantum-secure protocols.</p>
+                    <div class="application-stats">
+                        <span class="stat">Unbreakable</span>
+                        <span class="stat">Security</span>
+                    </div>
+                </div>
+                
+                <div class="application-card">
+                    <div class="application-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <h3>Logistics Optimization</h3>
+                    <p>Solving complex routing problems for delivery networks and supply chains.</p>
+                    <div class="application-stats">
+                        <span class="stat">Optimal</span>
+                        <span class="stat">Routes</span>
+                    </div>
+                </div>
+                
+                <div class="application-card">
+                    <div class="application-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Machine Learning</h3>
+                    <p>Accelerating AI training and enabling new types of neural networks.</p>
+                    <div class="application-stats">
+                        <span class="stat">Enhanced</span>
+                        <span class="stat">AI Training</span>
+                    </div>
+                </div>
+                
+                <div class="application-card">
+                    <div class="application-icon">
+                        <i class="fas fa-atom"></i>
+                    </div>
+                    <h3>Material Science</h3>
+                    <p>Designing new materials with specific properties for advanced technologies.</p>
+                    <div class="application-stats">
+                        <span class="stat">Novel</span>
+                        <span class="stat">Materials</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Qarakal's Approach -->
+    <section class="qarakal-approach">
+        <div class="container">
+            <div class="section-header">
+                <h2>Qarakal's Quantum Approach</h2>
+                <p>How we're making quantum computing accessible</p>
+            </div>
+            <div class="approach-content">
+                <div class="approach-text">
+                    <h3>Democratizing Quantum Computing</h3>
+                    <p>At Qarakal, we believe quantum computing should be accessible to everyone, not just large corporations or research institutions. Our approach focuses on three key pillars:</p>
+                    
+                    <div class="approach-pillars">
+                        <div class="pillar">
+                            <h4><i class="fas fa-cloud"></i> Cloud Access</h4>
+                            <p>Access our quantum computers through the cloud, eliminating the need for expensive hardware investments.</p>
+                        </div>
+                        
+                        <div class="pillar">
+                            <h4><i class="fas fa-code"></i> Developer-Friendly</h4>
+                            <p>Simple APIs and programming interfaces that make quantum computing accessible to developers.</p>
+                        </div>
+                        
+                        <div class="pillar">
+                            <h4><i class="fas fa-graduation-cap"></i> Education</h4>
+                            <p>Comprehensive learning resources and tutorials to help you understand and use quantum computing.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="approach-visual">
+                    <div class="quantum-workflow">
+                        <div class="workflow-step">
+                            <div class="step-number">1</div>
+                            <h4>Connect</h4>
+                            <p>Access our quantum cloud platform</p>
+                        </div>
+                        <div class="workflow-arrow">→</div>
+                        <div class="workflow-step">
+                            <div class="step-number">2</div>
+                            <h4>Code</h4>
+                            <p>Write quantum algorithms</p>
+                        </div>
+                        <div class="workflow-arrow">→</div>
+                        <div class="workflow-step">
+                            <div class="step-number">3</div>
+                            <h4>Compute</h4>
+                            <p>Run on quantum hardware</p>
+                        </div>
+                        <div class="workflow-arrow">→</div>
+                        <div class="workflow-step">
+                            <div class="step-number">4</div>
+                            <h4>Results</h4>
+                            <p>Get quantum-powered insights</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="pics/logo Qarakal.png" alt="Qarakal Logo" class="logo-img">
+                        <span class="logo-text">Qarakal</span>
+                    </div>
+                    <p>Pioneering the quantum computing revolution</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="technology.html">Technology</a></li>
+
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="quantum-explained.html">How It Works</a></li>
+                        <li><a href="timeline.html">Timeline</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Documentation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Qarakal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="quantum-explained.js"></script>
+</body>
+</html>
